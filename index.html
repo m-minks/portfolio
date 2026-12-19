@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>João Pedro Livino Bernardino | Desenvolvedor Web, Designer &amp; Artista</title>
+  <meta name="description" content="Portfólio de João Pedro Livino Bernardino (@un.dashed): Desenvolvedor Web, Designer e Artista. Criador do Elgaly Express e do projeto mestre Assault on the Helltower.">
+  <meta name="theme-color" content="#271c3b">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Darumadrop+One&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navegação flutuante minimalista -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-pill" aria-label="Navegação principal">
+      <a href="#sobre" class="nav-brand">
+        <span class="nav-handle">@un.dashed</span>
+      </a>
+
+      <button type="button" class="nav-menu-btn" id="navMenuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#sobre" class="nav-link active">Sobre</a>
+        <a href="#artes" class="nav-link">Artes</a>
+        <a href="#elgaly-express" class="nav-link">Elgaly Express</a>
+        <a href="#helltower" class="nav-link">Helltower</a>
+        <a href="#musica" class="nav-link">Música</a>
+        <a href="#contato" class="nav-link nav-link-accent">Contato</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ================================================================
+         SEÇÃO 1: QUEM SOU EU E O QUE FAÇO (Editorial aberto no canvas)
+         ================================================================ -->
+    <section class="hero-band" id="sobre">
+      <div class="wrap hero-grid">
+        <div class="hero-copy reveal is-revealed">
+          <div class="index-line">
+            <span class="index-num">01</span>
+            <span class="index-label">QUEM SOU EU</span>
+          </div>
+
+          <h1 class="hero-title">
+            João Pedro<br>
+            <span class="hero-surname">Livino Bernardino</span>
+          </h1>
+
+          <div class="role-strip" aria-label="Áreas de atuação">
+            <span>Desenvolvedor WEB</span>
+            <span class="role-dot" aria-hidden="true">✦</span>
+            <span>Designer</span>
+            <span class="role-dot" aria-hidden="true">✦</span>
+            <span>Artista</span>
+          </div>
+
+          <p class="hero-bio">
+            Crio projetos na web, identidades visuais e ilustrações com a mesma preocupação: que tudo tenha
+            <strong>personalidade, calma e cuidado nos detalhes</strong>. Sou formado em
+            <strong>Desenvolvimento de Sistemas</strong> e estou no caminho de me graduar na área
+            (Análise e Desenvolvimento de Sistemas).
+          </p>
+
+          <p class="hero-bio hero-bio-soft">
+            No meio disso tudo, venho construindo com carinho o meu projeto mestre:
+            <strong>Assault on the Helltower</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#artes" class="btn-zine btn-fill">Ver minhas artes ↓</a>
+            <a href="#helltower" class="btn-zine btn-paper">Conhecer o Helltower</a>
+          </div>
+        </div>
+
+        <aside class="hero-card-wrap reveal is-revealed" aria-label="Ficha do criador">
+          <div class="dossier-sheet">
+            <div class="dossier-tape" aria-hidden="true"></div>
+            <div class="dossier-top">
+              <span>FICHA DO CRIADOR</span>
+              <span class="dossier-code">ED. 2026</span>
+            </div>
+
+            <div class="dossier-rows">
+              <div class="dossier-row">
+                <span class="row-index">A</span>
+                <div>
+                  <h3>Desenvolvimento Web</h3>
+                  <p>Sites, PWAs e apps feitos com foco em velocidade e resposta tátil.</p>
+                </div>
+              </div>
+
+              <div class="dossier-row">
+                <span class="row-index">B</span>
+                <div>
+                  <h3>Design</h3>
+                  <p>Direção visual, logotipos, interfaces e sistemas consistentes.</p>
+                </div>
+              </div>
+
+              <div class="dossier-row">
+                <span class="row-index">C</span>
+                <div>
+                  <h3>Arte &amp; Ilustração</h3>
+                  <p>Pôsteres autorais, personagens, textura halftone e narrativas visuais.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="dossier-footer">
+              <div>
+                <small>FORMAÇÃO</small>
+                <strong>Dev. de Sistemas • Graduando ADS</strong>
+              </div>
+              <a href="#elgaly-express" class="dossier-jump" aria-label="Ir para Elgaly Express">↗</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Fita editorial suave separando intro da galeria -->
+    <div class="ribbon-strip" aria-hidden="true">
+      <div class="ribbon-track">
+        <span>Desenvolvimento Web</span><b>✦</b>
+        <span>Design Visual</span><b>✦</b>
+        <span>Arte Autoral</span><b>✦</b>
+        <span>Elgaly Express</span><b>✦</b>
+        <span>Assault on the Helltower</span><b>✦</b>
+        <span>Trilha Sonora</span><b>✦</b>
+        <span>@un.dashed</span><b>✦</b>
+        <span>Bateria Voadora</span><b>✦</b>
+        <span>Desenvolvimento Web</span><b>✦</b>
+        <span>Design Visual</span><b>✦</b>
+        <span>Arte Autoral</span><b>✦</b>
+        <span>Elgaly Express</span><b>✦</b>
+        <span>Assault on the Helltower</span><b>✦</b>
+        <span>Trilha Sonora</span><b>✦</b>
+        <span>@un.dashed</span><b>✦</b>
+        <span>Bateria Voadora</span><b>✦</b>
+      </div>
+    </div>
+
+    <!-- ================================================================
+         SEÇÃO 2: MINHAS ARTES (Mural de pôsteres, só arquivos "show")
+         ================================================================ -->
+    <section class="gallery-band" id="artes">
+      <div class="wrap">
+        <header class="band-header reveal">
+          <div>
+            <div class="index-line">
+              <span class="index-num">02</span>
+              <span class="index-label">MURAL SELECIONADO</span>
+            </div>
+            <h2 class="band-title">Minhas Artes</h2>
+          </div>
+          <p class="band-lead">
+            Quatro pôsteres e ilustrações do meu repertório autoral. Clique em qualquer peça para abrir ampliada e navegar com as setas.
+          </p>
+        </header>
+
+        <div class="poster-wall">
+          <button type="button" class="poster-card reveal" data-art-index="0" aria-label="Ampliar arte Sem Tempo Para Descanso">
+            <div class="poster-top">
+              <span>FIG. 01</span>
+              <span>Elgaly Express</span>
+            </div>
+            <div class="poster-frame">
+              <img src="assets/express-show.jpg" alt="Sem Tempo Para Descanso, pôster do Elgaly Express" loading="lazy">
+            </div>
+            <div class="poster-caption">
+              <h3>Sem Tempo Para Descanso</h3>
+              <p>Pôster promocional • Quadrinhos &amp; halftone</p>
+            </div>
+          </button>
+
+          <button type="button" class="poster-card reveal" data-art-index="1" aria-label="Ampliar arte Assault on the Helltower">
+            <div class="poster-top">
+              <span>FIG. 02</span>
+              <span>Projeto Mestre</span>
+            </div>
+            <div class="poster-frame">
+              <img src="assets/helltower-show.jpg" alt="Assault on the Helltower, pôster Primordial" loading="lazy">
+            </div>
+            <div class="poster-caption">
+              <h3>Assault on the Helltower</h3>
+              <p>Pôster conceitual • Universo Primordial</p>
+            </div>
+          </button>
+
+          <button type="button" class="poster-card reveal" data-art-index="2" aria-label="Ampliar arte Unnamed Creatures">
+            <div class="poster-top">
+              <span>FIG. 03</span>
+              <span>Arte Mista</span>
+            </div>
+            <div class="poster-frame">
+              <img src="assets/unnamed-show.jpg" alt="Unnamed Creatures, arte mista com stickers digitais" loading="lazy">
+            </div>
+            <div class="poster-caption">
+              <h3>Unnamed Creatures</h3>
+              <p>Fotografia, ilustração &amp; caixa de diálogo</p>
+            </div>
+          </button>
+
+          <button type="button" class="poster-card reveal" data-art-index="3" aria-label="Ampliar arte Creature in the Woods">
+            <div class="poster-top">
+              <span>FIG. 04</span>
+              <span>Pôster</span>
+            </div>
+            <div class="poster-frame">
+              <img src="assets/woods-show.jpg" alt="Creature in the Woods, pôster minimalista" loading="lazy">
+            </div>
+            <div class="poster-caption">
+              <h3>Creature in the Woods</h3>
+              <p>Ilustração minimalista &amp; formas geométricas</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SEÇÃO 3: ELGALY EXPRESS (Faixa dedicada em roxo profundo)
+         ================================================================ -->
+    <section class="express-band" id="elgaly-express">
+      <div class="wrap">
+        <div class="express-head reveal">
+          <div class="express-head-left">
+            <div class="index-line index-light">
+              <span class="index-num">03</span>
+              <span class="index-label">PROJETO PUBLICADO</span>
+            </div>
+            <img src="assets/express-logo.png" alt="Logotipo Elgaly Express" class="express-logo">
+          </div>
+
+          <div class="express-head-right">
+            <span class="express-status-pill">No ar • Web, PWA &amp; Android</span>
+            <p class="express-summary">
+              Um aplicativo gamificado de rotinas, prazos e hábitos criado para equilibrar faculdade, projetos e dia a dia sem cara de planilha fria. Tarefas viram <strong>encomendas com data e prioridade</strong>, com visual neo-brutalista e sincronização em nuvem.
+            </p>
+          </div>
+        </div>
+
+        <div class="express-features reveal">
+          <article class="exp-tile">
+            <span class="exp-num">01</span>
+            <h3>Encomendas &amp; Prazos</h3>
+            <p>Organize entregas por prioridade, embalagens temáticas, contagem regressiva e alertas antecipados.</p>
+          </article>
+
+          <article class="exp-tile">
+            <span class="exp-num">02</span>
+            <h3>Rotina &amp; Streaks</h3>
+            <p>Hábitos recorrentes por dia da semana, sequência diária e sistema de recompensas em Conchas EEX.</p>
+          </article>
+
+          <article class="exp-tile">
+            <span class="exp-num">03</span>
+            <h3>Tudum IA</h3>
+            <p>Assistente integrada com Google Gemini que transforma mensagens longas em tarefas e eventos prontos.</p>
+          </article>
+
+          <article class="exp-tile">
+            <span class="exp-num">04</span>
+            <h3>Nuvem, PDF &amp; Mobile</h3>
+            <p>Tempo real com Firebase, relatórios térmicos em PDF para impressão, PWA e app Android via Capacitor 6.</p>
+          </article>
+        </div>
+
+        <div class="express-bar reveal">
+          <div class="express-stack" aria-label="Tecnologias utilizadas">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript Vanilla</span>
+            <span>Firebase</span>
+            <span>Capacitor 6</span>
+            <span>Gemini IA</span>
+          </div>
+
+          <a href="https://elgalyexpress.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-zine btn-cream">
+            Abrir Elgaly Express ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SEÇÃO 4: ASSAULT ON THE HELLTOWER (Palco full-bleed com vídeo)
+         ================================================================ -->
+    <section class="helltower-stage" id="helltower" aria-labelledby="helltowerHeading">
+      <video
+        class="helltower-video"
+        id="helltowerVideo"
+        autoplay
+        loop
+        muted
+        playsinline
+        preload="auto"
+        poster="assets/helltower-bg.jpg"
+        aria-hidden="true">
+        <source src="assets/helltower-video-bg.mp4" type="video/mp4">
+      </video>
+      <div class="helltower-scrim" aria-hidden="true"></div>
+
+      <div class="wrap helltower-content reveal">
+        <div class="index-line index-light index-center">
+          <span class="index-num">04</span>
+          <span class="index-label">PROJETO MESTRE • EM DESENVOLVIMENTO</span>
+        </div>
+
+        <h2 id="helltowerHeading" class="sr-only">Assault on the Helltower</h2>
+
+        <div class="helltower-logo-wrap">
+          <img src="assets/helltower-logo-light.png" alt="Logotipo Assault on the Helltower" class="helltower-logo">
+        </div>
+
+        <p class="helltower-desc">
+          Meu projeto mestre autoral atualmente em desenvolvimento. É um jogo <strong>Bullet-Hell</strong> single-player onde concentro direção de arte, design visual, construção de universo e desenvolvimento em uma obra própria, com <strong>demo já disponível no Game Jolt</strong>.
+        </p>
+
+        <dl class="ht-console" aria-label="Ficha do jogo Assault on the Helltower">
+          <div class="ht-console-item">
+            <dt>JOGADORES</dt>
+            <dd>1</dd>
+          </div>
+          <div class="ht-console-item">
+            <dt>CATEGORIA</dt>
+            <dd>Bullet-Hell</dd>
+          </div>
+          <div class="ht-console-item">
+            <dt>STATUS</dt>
+            <dd>Demo no ar</dd>
+          </div>
+          <div class="ht-console-item">
+            <dt>ONDE JOGAR</dt>
+            <dd>Game Jolt</dd>
+          </div>
+        </dl>
+
+        <div class="helltower-actions">
+          <a href="https://gamejolt.com/games/assaultonthehelltower/1080310" target="_blank" rel="noopener noreferrer" class="btn-zine btn-cream">
+            Jogar demo no Game Jolt ↗
+          </a>
+          <button type="button" class="btn-zine btn-ghost" id="openHelltowerPoster">
+            Ver pôster em destaque ⤢
+          </button>
+        </div>
+      </div>
+
+      <button type="button" class="video-toggle-btn" id="videoToggleBtn" aria-label="Pausar vídeo de fundo" aria-pressed="false">
+        Pausar vídeo
+      </button>
+    </section>
+
+    <!-- ================================================================
+         SEÇÃO 5: MÚSICA & TRILHA SONORA (Spotify Embed)
+         ================================================================ -->
+    <section class="music-band" id="musica">
+      <div class="wrap music-grid">
+        <div class="music-copy reveal">
+          <div class="index-line">
+            <span class="index-num">05</span>
+            <span class="index-label">MÚSICA &amp; TRILHA SONORA</span>
+          </div>
+
+          <h2 class="band-title">Também faço músicas</h2>
+
+          <p class="music-desc">
+            Além de código, design e arte, também componho músicas autorais. Este álbum é a <strong>trilha sonora oficial de Assault on the Helltower</strong>, feita para acompanhar o clima, o ritmo e o universo do jogo.
+          </p>
+
+          <p class="music-note">
+            Dê o play direto aqui pelo Spotify para ouvir as faixas enquanto explora o portfólio.
+          </p>
+
+          <div class="music-tags">
+            <span>Trilha Sonora</span>
+            <span>Assault on the Helltower</span>
+            <span>Spotify</span>
+          </div>
+
+          <a href="https://open.spotify.com/album/5PVdCQNGeMv8Xlzu3gnHDa" target="_blank" rel="noopener noreferrer" class="spcode-card" title="Abrir álbum no Spotify" aria-label="Código do Spotify para a trilha sonora de Assault on the Helltower">
+            <img src="assets/spcode.png" alt="Código de barras do Spotify do álbum de Assault on the Helltower" class="spcode-img">
+          </a>
+        </div>
+
+        <div class="music-player-wrap reveal">
+          <div class="music-sleeve">
+            <div class="music-sleeve-top">
+              <span>ÁLBUM ORIGINAL</span>
+              <span class="music-sleeve-badge">OST</span>
+            </div>
+            <div class="music-iframe-shell">
+              <iframe
+                data-testid="embed-iframe"
+                style="border-radius:12px"
+                src="https://open.spotify.com/embed/album/5PVdCQNGeMv8Xlzu3gnHDa?utm_source=generator&si=4f1ac9efa7b5450f"
+                width="100%"
+                height="352"
+                frameborder="0"
+                allowfullscreen=""
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy"
+                title="Trilha sonora de Assault on the Helltower no Spotify"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SEÇÃO 6: CONTATO (Cartão postal minimalista, sem WhatsApp)
+         ================================================================ -->
+    <section class="contact-band" id="contato">
+      <div class="wrap">
+        <div class="postcard reveal">
+          <div class="postcard-inner">
+            <div class="postcard-stamp" aria-hidden="true">
+              <span>CORREIO</span>
+              <strong>2026</strong>
+            </div>
+
+            <div class="index-line index-center">
+              <span class="index-num">06</span>
+              <span class="index-label">CONTATO</span>
+            </div>
+
+            <h2 class="contact-title">Bora conversar?</h2>
+
+            <p class="contact-desc">
+              Para projetos web, design, ilustrações ou só trocar uma ideia sobre arte e desenvolvimento, me chama direto no meu Instagram profissional.
+            </p>
+
+            <div class="contact-actions">
+              <a href="https://www.instagram.com/un.dashed/" target="_blank" rel="noopener noreferrer" class="btn-zine btn-fill btn-lg">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+                <span>Instagram @un.dashed ↗</span>
+              </a>
+
+              <button type="button" class="btn-zine btn-paper" id="copyInstaBtn">
+                Copiar @un.dashed
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img src="assets/flyingbattery.png" alt="Bateria Voadora" class="footer-logo">
+        <div>
+          <p class="footer-name">João Pedro Livino Bernardino</p>
+          <p class="footer-role">Desenvolvedor Web • Designer • Artista</p>
+        </div>
+      </div>
+
+      <div class="footer-right">
+        <a href="https://www.instagram.com/un.dashed/" target="_blank" rel="noopener noreferrer" class="footer-insta">@un.dashed</a>
+        <p class="footer-copy">© 2026 Bateria Voadora</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox das artes -->
+  <div class="lightbox" id="artLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-panel">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Fechar visualização">&times;</button>
+
+      <div class="lightbox-media">
+        <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Arte anterior">‹</button>
+        <img id="lightboxImg" src="" alt="">
+        <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Próxima arte">›</button>
+      </div>
+
+      <div class="lightbox-info">
+        <span class="lightbox-tag" id="lightboxTag"></span>
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxDesc"></p>
+        <span class="lightbox-counter" id="lightboxCounter"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast de aviso -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
